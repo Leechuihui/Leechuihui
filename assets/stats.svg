@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub stats">
+  <rect width="495" height="195" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="25" y="35" fill="#c9d1d9" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600">Leechuihui's GitHub Stats</text>
+  <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9">
+    <text x="25" y="75">⭐ Total Stars</text><text x="470" y="75" text-anchor="end" font-weight="700" fill="#3fb950">3</text>
+    <text x="25" y="105">📦 Public Repos</text><text x="470" y="105" text-anchor="end" font-weight="700" fill="#58a6ff">18</text>
+    <text x="25" y="135">👥 Followers</text><text x="470" y="135" text-anchor="end" font-weight="700" fill="#8b5cf6">2</text>
+    <text x="25" y="165">📈 Contributions (1y)</text><text x="470" y="165" text-anchor="end" font-weight="700" fill="#f0883e">315</text>
+  </g>
+</svg>
