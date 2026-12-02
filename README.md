@@ -7,7 +7,7 @@
 [![🌊 FreeHarbor](https://github-readme-stats.vercel.app/api/pin/?username=Leechuihui&repo=FreeHarbor&theme=dark)](https://github.com/Leechuihui/FreeHarbor)
 [![HashWizard](https://github-readme-stats.vercel.app/api/pin/?username=Leechuihui&repo=HashWizard&theme=dark)](https://github.com/Leechuihui/HashWizard)
 
-![stats](https://github-readme-stats.vercel.app/api?username=Leechuihui&show_icons=true&theme=dark&hide_border=true)
+<img src="https://img.shields.io/badge/Total%20Stars-3-3fb950?style=for-the-badge&logo=github&logoColor=white" alt="Total Stars: 3"> <img src="https://img.shields.io/badge/Repositories-18-58a6ff?style=for-the-badge&logo=github&logoColor=white" alt="Repositories: 18"> <img src="https://img.shields.io/badge/Followers-2-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Followers: 2">
 ![streak](https://streak-stats.demolab.com?user=Leechuihui&theme=dark&hide_border=true)
 
 ## Pinned work
