@@ -4,10 +4,10 @@
 
 **架构师 / 网络安全** — 专注于打造凭借真正实用价值赢得 Star 的工具。🌐 [blog.bgcbuilding.com](https://blog.bgcbuilding.com)
 
-[![🌊 FreeHarbor](https://github-readme-stats.vercel.app/api/pin/?username=Leechuihui&repo=FreeHarbor&theme=dark)](https://github.com/Leechuihui/FreeHarbor)
-[![HashWizard](https://github-readme-stats.vercel.app/api/pin/?username=Leechuihui&repo=HashWizard&theme=dark)](https://github.com/Leechuihui/HashWizard)
+<a href="https://github.com/Leechuihui/FreeHarbor"><img src="https://img.shields.io/github/stars/Leechuihui/FreeHarbor?style=for-the-badge&logo=github&color=3fb950&label=FreeHarbor" alt="FreeHarbor stars"></a>
+<a href="https://github.com/Leechuihui/HashWizard"><img src="https://img.shields.io/github/stars/Leechuihui/HashWizard?style=for-the-badge&logo=github&color=58a6ff&label=HashWizard" alt="HashWizard stars"></a>
+<a href="https://github.com/Leechuihui?tab=followers"><img src="https://img.shields.io/github/followers/Leechuihui?style=for-the-badge&logo=github&color=8b5cf6&label=Followers" alt="followers"></a>
 
-![stats](https://github-readme-stats.vercel.app/api?username=Leechuihui&show_icons=true&theme=dark&hide_border=true)
 ![streak](https://streak-stats.demolab.com?user=Leechuihui&theme=dark&hide_border=true)
 
 ## 🚀 置顶作品
