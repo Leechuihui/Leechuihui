@@ -13,23 +13,18 @@
 ## Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Leechuihui/Leechuihui/main/assets/stats.svg" alt="GitHub stats" width="60%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Leechuihui&theme=github_dark" alt="profile summary" width="98%">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Leechuihui/Leechuihui/main/assets/contributions.svg" alt="Contribution heatmap" width="98%">
-</p>
-
-<details>
-<summary>More charts (third-party, cached 4-24h)</summary>
-
-<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Leechuihui&theme=github_dark" alt="stats" width="32%">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Leechuihui&theme=github_dark" alt="languages by repo" width="32%">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Leechuihui&theme=github_dark" alt="languages by commit" width="32%">
-  <img src="https://streak-stats.demolab.com?user=Leechuihui&theme=dark&hide_border=true" alt="streak" width="32%">
 </p>
 
-</details>
+<p align="center">
+  <img src="https://ghchart.rshah.org/Leechuihui" alt="contribution chart" width="98%">
+</p>
 
 ## Pinned work
 
