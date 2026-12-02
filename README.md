@@ -34,7 +34,7 @@
 |  **[HashWizard](https://github.com/Leechuihui/HashWizard)** | Interactive password hash cracking tool in pure Python |
 | **[ONSINT](https://github.com/Leechuihui/ONSINT)** | Open-source network intelligence toolkit |
 |  **[umbra](https://github.com/Leechuihui/umbra)** | Post-exploitation framework (bilingual) |
-|  **[cloud-mail-plus](https://github.com/Leechuihui/cloud-mail-plus)** | Cloudflare Workers email platform |
+|  **[cloud-mail-plus]（https://github.com/Leechuihui/LinkedInt.py)** | Cloudflare Workers email platform |
 
 
 ⭐️ **If any repo saved you time, a star helps others find it too.**
