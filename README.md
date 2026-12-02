@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/Total%20Stars-3-3fb950?style=for-the-badge&logo=github&logoColor=white" alt="Total Stars: 3"> <img src="https://img.shields.io/badge/Repositories-18-58a6ff?style=for-the-badge&logo=github&logoColor=white" alt="Repositories: 18"> <img src="https://img.shields.io/badge/Followers-2-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Followers: 2">
 ![streak](https://streak-stats.demolab.com?user=Leechuihui&theme=dark&hide_border=true)
 
-## 📊 Activity
+## Activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Leechuihui&theme=github_dark" alt="profile summary" width="98%">
