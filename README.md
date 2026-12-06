@@ -4,10 +4,6 @@
 
 **Architect / CyberSecurity** — building tools that earn their stars by being genuinely useful. 🌐 [blog.bgcbuilding.com](https://blog.bgcbuilding.com)
 
-[![🌊 FreeHarbor](https://github-readme-stats.vercel.app/api/pin/?username=Leechuihui&repo=FreeHarbor&theme=dark)](https://github.com/Leechuihui/FreeHarbor)
-[![HashWizard](https://github-readme-stats.vercel.app/api/pin/?username=Leechuihui&repo=HashWizard&theme=dark)](https://github.com/Leechuihui/HashWizard)
-
-![streak](https://streak-stats.demolab.com?user=Leechuihui&theme=dark&hide_border=true)
 
 ## Activity
 
