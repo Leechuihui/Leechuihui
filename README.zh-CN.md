@@ -18,5 +18,5 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Leechuihui&show_icons=true&include_all_commits=true&count_private=true&bg_color=F5F4F0&title_color=232320&text_color=6E6C66&icon_color=9C998F&border_color=E0DED7" alt="GitHub 统计" width="49%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leechuihui&layout=compact&langs_count=8&card_width=467&bg_color=F5F4F0&title_color=232320&text_color=6E6C66&border_color=E0DED7" alt="常用语言" width="49%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leechuihui&layout=compact&langs_count=8&card_width=455&bg_color=F5F4F0&title_color=232320&text_color=6E6C66&border_color=E0DED7" alt="常用语言" width="49%">
 </p>
