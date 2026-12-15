@@ -59,10 +59,6 @@ Trained as an architect. Working in security. Both are the same discipline to me
 ## Signals
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Leechuihui&label=PROFILE%20VIEWS&color=232320&style=flat-square" width="176" height="20" alt="Profile views">  <img src="https://img.shields.io/github/stars/Leechuihui?label=TOTAL%20STARS&affiliations=OWNER&style=flat-square&labelColor=232320&color=F5F4F0" width="176" height="20" alt="Total stars">  <img src="https://img.shields.io/github/followers/Leechuihui?label=FOLLOWERS&style=flat-square&labelColor=232320&color=F5F4F0" width="176" height="20" alt="Followers">
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Leechuihui&show_icons=true&include_all_commits=true&count_private=true&bg_color=F5F4F0&title_color=232320&text_color=6E6C66&icon_color=9C998F&border_color=E0DED7" alt="GitHub stats" width="467" height="195">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leechuihui&layout=compact&langs_count=8&card_width=467&bg_color=F5F4F0&title_color=232320&text_color=6E6C66&border_color=E0DED7" alt="Top languages" width="467" height="195">
 </p>
