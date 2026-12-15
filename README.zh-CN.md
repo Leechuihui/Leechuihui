@@ -59,9 +59,7 @@
 ## 数据
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Leechuihui&label=PROFILE%20VIEWS&color=673065&style=flat-square" width="176" height="20" alt="主页访问">  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FLeechuihui%2FLeechuihui%2Fmain%2Fdata%2Fviews.json&style=flat-square" width="176" height="20" alt="仓库访问 · 14 天">  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FLeechuihui%2FLeechuihui%2Fmain%2Fdata%2Fviews-freeharbor.json&style=flat-square" width="176" height="20" alt="FreeHarbor 访问 · 14 天">
-  <br>
-  <img src="https://img.shields.io/github/stars/Leechuihui?label=TOTAL%20STARS&affiliations=OWNER&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="累计星标">  <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/total?label=DOWNLOADS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="总下载">  <img src="https://img.shields.io/github/followers/Leechuihui?label=FOLLOWERS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="关注者">
+  <img src="https://komarev.com/ghpvc/?username=Leechuihui&label=PROFILE%20VIEWS&color=673065&style=flat-square" width="176" height="20" alt="主页访问">  <img src="https://img.shields.io/github/stars/Leechuihui?label=TOTAL%20STARS&affiliations=OWNER&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="累计星标">  <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/total?label=DOWNLOADS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="总下载">  <img src="https://img.shields.io/github/followers/Leechuihui?label=FOLLOWERS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="关注者">
 </p>
 
 **客户端下载量** &nbsp;·&nbsp; 来自 FreeHarbor `clients` 发布包的实时统计

@@ -59,9 +59,7 @@ Trained as an architect. Working in security. Both are the same discipline to me
 ## Signals
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Leechuihui&label=PROFILE%20VIEWS&color=673065&style=flat-square" width="176" height="20" alt="Profile views">  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FLeechuihui%2FLeechuihui%2Fmain%2Fdata%2Fviews.json&style=flat-square" width="176" height="20" alt="Repo views · 14d">  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FLeechuihui%2FLeechuihui%2Fmain%2Fdata%2Fviews-freeharbor.json&style=flat-square" width="176" height="20" alt="FreeHarbor views · 14d">
-  <br>
-  <img src="https://img.shields.io/github/stars/Leechuihui?label=TOTAL%20STARS&affiliations=OWNER&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="Total stars">  <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/total?label=DOWNLOADS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="Downloads">  <img src="https://img.shields.io/github/followers/Leechuihui?label=FOLLOWERS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="Followers">
+  <img src="https://komarev.com/ghpvc/?username=Leechuihui&label=PROFILE%20VIEWS&color=673065&style=flat-square" width="176" height="20" alt="Profile views">  <img src="https://img.shields.io/github/stars/Leechuihui?label=TOTAL%20STARS&affiliations=OWNER&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="Total stars">  <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/total?label=DOWNLOADS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="Downloads">  <img src="https://img.shields.io/github/followers/Leechuihui?label=FOLLOWERS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="Followers">
 </p>
 
 **Client downloads** &nbsp;·&nbsp; live counts from the FreeHarbor `clients` release
