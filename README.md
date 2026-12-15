@@ -23,7 +23,7 @@
 
 Trained as an architect. Working in security. Both are the same discipline to me: understand the load path before you draw the wall, then hide the seams so nobody has to think about them. Buildings taught me structure and documents; security taught me adversaries and evidence. The output is small tools, systems, and bilingual writing that can be read cold.
 
-<p align="center"><img src="assets/seal.svg" width="112" alt="Leechuihui seal"></p>
+<p align="center"><img src="assets/seal.svg" width="112" alt="seal"></p>
 
 <img src="assets/elevation.svg" width="100%" alt="建筑立面 · PLATE II">
 

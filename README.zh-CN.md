@@ -23,7 +23,7 @@
 
 科班建筑，实战安全。在我这里两者是同一种手艺：先把受力想清楚，再落笔砌墙；最后把接缝收掉，让用的人不必再想它。建筑教我结构与图纸，安全教我对手与证据。产出的东西很小：工具、系统，以及不需要开口问人就能读懂的双语说明。
 
-<p align="center"><img src="assets/seal.svg" width="112" alt="Leechuihui 印章"></p>
+<p align="center"><img src="assets/seal.svg" width="112" alt="印章"></p>
 
 <img src="assets/elevation.svg" width="100%" alt="建筑立面 · PLATE II">
 
