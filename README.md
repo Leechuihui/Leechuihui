@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="assets/scene-real.svg" width="100%" alt="The Quiet Corner — 手绘数字草地（真实 Three.js 场景 · 昼夜循环）">
-
-**拖动旋转 · 昼夜切换 · 萤火虫** &nbsp;→&nbsp; [在博客里玩交互版](https://blog.bgcbuilding.com/)
-
-<br>
-
-[阅读博客](https://blog.bgcbuilding.com/posts.html) &nbsp;·&nbsp; [写作](https://blog.bgcbuilding.com) &nbsp;·&nbsp; [FreeHarbor](https://leechuihui.github.io/FreeHarbor/) &nbsp;·&nbsp; [简体中文](README.zh-CN.md)
+<img src="assets/scene-real.svg" width="100%" alt="The Quiet Corner — hand-drawn digital meadow, real Three.js scene with a day-to-night cycle">
 
 </div>
 
