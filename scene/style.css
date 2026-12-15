@@ -1,0 +1,573 @@
+@font-face {
+  font-family: 'Fraunces';
+  src: url('./assets/fonts/Fraunces-Variable.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --ink: #2f2e28;
+  --ink-soft: #6c6a60;
+  --paper: #f7f4ec;
+  --red: #b5463c;
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+body.night {
+  --ink: #e9ecf6;
+  --ink-soft: #a8b4cf;
+  --paper: #0b1430;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; height: 100%; overflow: hidden;
+  background: var(--paper); color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", "Songti SC", Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 3s linear, color 3s linear;
+}
+body { cursor: grab; }
+body.grabbing, body.grabbing * { cursor: grabbing !important; }
+
+/* ---------- 天空分层：白天 / 黄昏 / 夜晚 ---------- */
+.sky {
+  position: fixed; inset: 0; z-index: 0;
+  background:
+    radial-gradient(18% 16% at 22% 8%, rgba(255,241,205,.7) 0%, rgba(255,232,180,.25) 45%, transparent 100%),
+    radial-gradient(65% 45% at 22% 8%, rgba(255,233,190,.22) 0%, transparent 78%),
+    radial-gradient(120% 80% at 50% 108%, rgba(138,156,102,.2) 0%, transparent 60%),
+    linear-gradient(180deg, #f0eade 0%, #eae2d3 52%, #ded5c3 100%);
+}
+.sky-dusk, .sky-night { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+.sky-dusk {
+  background:
+    radial-gradient(22% 18% at 74% 26%, rgba(255,188,120,.85) 0%, rgba(255,150,90,.25) 55%, transparent 80%),
+    radial-gradient(120% 70% at 50% 108%, rgba(120,70,90,.4), transparent 65%),
+    linear-gradient(180deg, #4a3a63 0%, #a55f5a 48%, #e0a06e 100%);
+}
+.sky-night {
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 26% 9%, rgba(255,255,255,.85) 50%, transparent 51%),
+    radial-gradient(2px 2px at 42% 22%, rgba(255,255,255,.9) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 58% 12%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 67% 30%, rgba(255,255,255,.75) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 88% 18%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 78% 8%, rgba(255,255,255,.8) 50%, transparent 51%),
+    radial-gradient(120% 70% at 50% 108%, rgba(48,72,110,.55) 0%, transparent 62%),
+    linear-gradient(180deg, #070e24 0%, #101c3e 48%, #233259 100%);
+}
+.grain {
+  position: fixed; inset: 0; z-index: 6; pointer-events: none; opacity: .2; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.14'/%3E%3C/svg%3E");
+}
+
+/* ---------- 3D ---------- */
+#stage { position: fixed; inset: 0; z-index: 1; touch-action: none; }
+#stage canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 1.4s var(--ease); }
+body.ready #stage canvas { opacity: 1; }
+
+
+/* ---------- 顶部导航 ---------- */
+.topbar {
+  position: fixed; z-index: 5; top: 0; left: 0; right: 0;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 22px clamp(20px, 3.4vw, 48px);
+}
+.brand-mark { width: 44px; height: 52px; display: grid; place-items: center; cursor: pointer; }
+.brand-mark img {
+  width: 100%; height: 100%; object-fit: contain;
+  transform: rotate(20deg);
+  filter: drop-shadow(2px 4px 5px rgba(30,26,20,.35)) drop-shadow(0 1px 1px rgba(30,26,20,.25));
+  transition: transform .4s var(--ease);
+}
+.brand-mark:hover img { transform: rotate(0deg) scale(1.1); }
+.topbar nav { display: flex; align-items: center; gap: clamp(10px, 1.6vw, 22px); }
+.topbar nav a, .topbar nav button {
+  font: inherit; font-size: 13px; color: var(--ink); text-decoration: none;
+  background: none; border: 0; cursor: pointer; padding: 6px 2px;
+}
+/* 太阳 → 月亮形变按钮 */
+.icon-btn { font-size: 19px !important; border: 0; background: none; cursor: pointer; }
+.sun-morph {
+  position: relative; width: 26px; height: 26px; padding: 0;
+  display: grid; place-items: center;
+}
+.sun-body {
+  position: absolute; width: 18px; height: 18px; border-radius: 50%;
+  background: #e8a13a;
+  overflow: hidden;
+  transition: background 3s var(--ease), transform 3s cubic-bezier(.4,0,.2,1);
+}
+.sun-cut {
+  position: absolute; width: 18px; height: 18px; border-radius: 50%;
+  background: var(--paper);   /* 遮挡圆，颜色与顶部背景一致 */
+  top: -3px; left: -20px;      /* 白天时完全在左侧外面 → 显示完整太阳 */
+  transition: left 3s cubic-bezier(.4,0,.2,1), top 3s cubic-bezier(.4,0,.2,1), background 3s;
+}
+.sun-rays {
+  position: absolute; inset: -2px; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, #e8a13a 0deg 8deg, transparent 8deg 45deg);
+  -webkit-mask: radial-gradient(circle, transparent 55%, #000 58%, #000 72%, transparent 75%);
+  mask: radial-gradient(circle, transparent 55%, #000 58%, #000 72%, transparent 75%);
+  opacity: 1; transition: opacity 3s var(--ease), transform 3s var(--ease);
+}
+/* 夜晚：遮挡圆滑入盖住大部分太阳 → 半圆 → 月弯；光芒淡出旋转；整体转一点 */
+body.night .sun-body { background: #f2e6b8; transform: rotate(-15deg); }
+body.night .sun-cut { left: -4px; top: -5px; background: var(--paper); }
+body.night .sun-rays { opacity: 0; transform: rotate(45deg) scale(.7); }
+.social {
+  display: grid; place-items: center;
+  width: 30px; height: 30px; border: 1px solid rgba(47,46,40,.28) !important;
+  border-radius: 5px; font-size: 12px !important;
+}
+body.night .social { border-color: rgba(233,236,246,.38) !important; }
+@property --sub-pr {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 46px;
+}
+.subscribe {
+  --sub-pr: 46px;   /* 长方形右侧内边距：控制其宽度 */
+  position: relative;
+  display: inline-flex; align-items: center;
+  background: var(--red) !important; color: #fff !important;
+  padding: 9px var(--sub-pr) 9px 15px !important; border-radius: 7px; font-size: 13px !important;
+  text-decoration: none; white-space: nowrap;
+  outline: none;
+  transition: background .4s var(--ease), --sub-pr .38s cubic-bezier(.4,0,.2,1), color .4s var(--ease);
+}
+.subscribe-label { transition: color .4s var(--ease); }
+/* 信封：默认贴在长方形内部右侧 */
+.subscribe-mail {
+  position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+  width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: rgba(255,255,255,.22); color: #fff; font-size: 14px;
+  transition: transform .45s cubic-bezier(.22,1,.36,1), background .4s var(--ease), right .45s cubic-bezier(.22,1,.36,1);
+}
+.subscribe::after {
+  content: ""; position: absolute;
+  left: -3px; right: -26px; top: -3px; bottom: -3px;
+  border: 2px solid #ff8a3d; border-radius: 11px;
+  opacity: 0; pointer-events: none;
+  transition: opacity .25s var(--ease);
+}
+/* 悬停/focus：长方形原地切短（--sub-pr 变小），信封滑到外面成独立圆，显示橙框 */
+.subscribe:hover, .subscribe:focus, .subscribe:focus-visible {
+  --sub-pr: 15px;
+  background: #e8887f !important; color: #2f2e28 !important;
+}
+.subscribe:hover .subscribe-label, .subscribe:focus .subscribe-label, .subscribe:focus-visible .subscribe-label { color: #2f2e28; }
+.subscribe:hover .subscribe-mail, .subscribe:focus .subscribe-mail, .subscribe:focus-visible .subscribe-mail {
+  right: -38px;
+  transform: translateY(-50%) scale(1.15);
+  background: var(--red); color: #fff;
+  box-shadow: 0 3px 10px rgba(181,70,60,.3);
+}
+.subscribe:hover::after, .subscribe:focus::after, .subscribe:focus-visible::after { opacity: 1; }
+/* 点击邮箱：长方形原地切得更短，圆形原地缩小；两者分离不重叠 */
+.subscribe.ink-click { --sub-pr: 4px; }
+.subscribe.ink-click .subscribe-mail { transform: translateY(-50%) scale(.82); }
+
+/* ---------- 主标题 ---------- */
+.hero {
+  position: fixed; z-index: 4; top: clamp(58px, 7vh, 100px); left: 0; right: 0;
+  text-align: center; pointer-events: none; padding: 0 20px;
+  perspective: 900px; perspective-origin: 50% 30%;
+}
+.hero h1 {
+  margin: 0 auto; font-size: clamp(42px, 6.4vw, 80px); font-weight: 400;
+  font-family: 'Fraunces', Georgia, serif;
+  letter-spacing: -.045em; line-height: 1.05;
+  width: max-content; max-width: 100%;
+  pointer-events: auto;   /* 让标题能接收鼠标事件（父级 .hero 为 none） */
+  cursor: default;
+}
+/* 标题行：really 前缀 / 后缀与萤火虫容器 */
+.title-line { position: relative; display: inline-flex; align-items: baseline; justify-content: center; }
+.title-line .really-extra {
+  /* 平时不显示也不占空间：宽度/字体为 0，柔和展开 */
+  display: inline-block;
+  width: 0;
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: width .55s var(--ease), max-width .55s var(--ease),
+              opacity .5s var(--ease), transform .5s var(--ease);
+  font-size: clamp(20px, 3vw, 40px);
+  font-style: italic;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+.title-line.hovered .really-extra { width: auto; max-width: 3em; opacity: 1; transform: translateY(0); }
+.really-q {
+  color: #e8b53a;   /* 黄色问号 */
+  margin-left: .04em;
+  text-shadow: 0 0 10px rgba(232,181,58,.45);
+}
+.really-mid {
+  font-size: .42em;
+  color: var(--red);
+  margin: 0 .12em;
+  width: 0; max-width: 0;
+}
+.title-line.hovered .really-mid { max-width: 3em; }
+
+/* 标题旁 5 只萤火虫：默认隐藏，夜晚浮现，划过字母时亮黄色 */
+.title-fireflies { position: absolute; inset: -40% -10%; pointer-events: none; }
+.title-firefly {
+  position: absolute;
+  left: var(--fx); top: var(--fy);
+  width: 9px; height: 9px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,238,140,.95) 0%, rgba(210,200,90,.5) 45%, transparent 70%);
+  opacity: 0;
+  filter: blur(.3px);
+  animation: flyFloat var(--fd) ease-in-out infinite alternate;
+  transition: opacity .45s var(--ease), transform .45s var(--ease);
+}
+/* 萤火虫平时完全不显示，只在鼠标靠近标题（.hovered）时浮现 */
+.title-line.hovered .title-firefly { opacity: .5; }
+.title-line.hovered .title-firefly.lit {
+  opacity: 1; transform: scale(2.1);
+  background: radial-gradient(circle, rgba(255,252,180,1) 0%, rgba(255,220,80,.85) 45%, transparent 75%);
+  box-shadow: 0 0 14px 6px rgba(255,220,90,.55);
+}
+@keyframes flyFloat {
+  from { translate: 0 0; }
+  to { translate: 5px -9px; }
+}
+
+.hero p { margin: 26px auto 0; max-width: 36rem; font-size: clamp(13px, 1.15vw, 16px); line-height: 1.7; letter-spacing: .01em; color: var(--ink-soft); }
+/* 打字机逐词柔和打印 */
+.hero p .typed-word {
+  display: inline;
+  opacity: 0;
+  filter: blur(4px);
+  transition: opacity .55s var(--ease), filter .55s var(--ease);
+}
+.hero p .typed-word.shown { opacity: 1; filter: blur(0); }
+
+/* 标题逐字浮现 + 逐字悬停反馈 */
+.hero h1 .letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(.28em) rotate(3deg);
+  animation: letterIn .8s cubic-bezier(.22,1.4,.36,1) forwards;
+  animation-play-state: paused;          /* 等模型加载完成后再播放 */
+  transform-style: preserve-3d;
+  backface-visibility: visible;
+  text-shadow:
+    1px 1px 0 rgba(47,46,40,.22), 2px 2px 0 rgba(47,46,40,.17),
+    3px 3px 0 rgba(47,46,40,.12), 5px 6px 8px rgba(47,46,40,.20);
+  transition: transform .45s cubic-bezier(.22,1.3,.36,1), color .3s,
+              font-variation-settings .9s cubic-bezier(.22,1.2,.36,1),
+              text-shadow .45s var(--ease);
+  cursor: default;
+  /* 文字颜色：草地绿 → 暖黄 → 砖红，与人物的红衣/红箱呼应 */
+  background-image: linear-gradient(175deg,
+    #3f5730 0%, #557036 26%, #718a44 50%, #9a8a4e 70%, #a3603e 88%, #943f30 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  /* 可变字体轴：每个字母不同，产生字形高度差异 */
+  font-variation-settings: "opsz" 9, "wght" 420, "SOFT" 0, "WONK" 1;
+}
+body.ready .hero h1 .letter { animation-play-state: running; }
+/* 夜晚：文字渐变转为冷色，与夜色草地呼应 */
+body.night .hero h1 .letter:not(.active) {
+  background-image: linear-gradient(175deg,
+    #6d8296 0%, #5b7486 30%, #7b8272 55%, #96654a 82%, #9b4636 100%);
+}
+@keyframes letterIn {
+  0%   { opacity: 0; transform: translateY(.4em) rotateY(-88deg) rotateX(22deg) translateZ(-60px) scale(.86); }
+  65%  { opacity: 1; transform: translateY(-.06em) rotateY(10deg) rotateX(-4deg) translateZ(12px) scale(1.03); }
+  100% { opacity: 1; transform: translateY(0) rotateY(0) rotateX(0) translateZ(0) scale(1); }
+}
+/* 鼠标进入的单个字母：放大 + 3D 浮雕（内凹阴影 + 外投影透视）
+   --ry 由 JS 根据鼠标左右移动方向设置：向左为负、向右为正 */
+.hero h1 .letter.active {
+  transform: perspective(700px) rotateY(var(--ry, 0deg)) rotateX(-12deg)
+             translateZ(46px) translateY(-8px) scale(1.32) !important;
+  background-image: none;   /* 悬停字母用纯色，让浮雕阴影可见 */
+  -webkit-text-fill-color: #fbf6ea;
+  color: #fbf6ea;
+  z-index: 2;
+  text-shadow:
+    -1px -1px 0 rgba(255,252,240,.7),
+    -2px -2px 1px rgba(255,252,240,.4),
+    1px 1px 0 rgba(58,46,30,.6),
+    2px 2px 0 rgba(58,46,30,.45),
+    4px 5px 2px rgba(58,46,30,.25),
+    9px 14px 18px rgba(30,24,16,.5);
+}
+/* 附近的字母随方向轻微跟随 */
+.hero h1 .letter.near {
+  transform: perspective(700px) rotateY(calc(var(--ry, 0deg) * .45))
+             translateZ(14px) scale(1.08) !important;
+  text-shadow: 2px 3px 5px rgba(47,46,40,.28);
+}
+/* 鼠标进入标题时：字母从第一个开始依次弹跳到末尾 */
+.hero h1 .letter.bounce {
+  animation: letterBounce .62s cubic-bezier(.28,1.5,.4,1) both;
+  animation-play-state: running;
+}
+@keyframes letterBounce {
+  0%   { transform: translateY(0) rotateY(0) rotateX(0) translateZ(0); }
+  35%  { transform: translateY(-24px) rotateY(18deg) rotateX(-10deg) translateZ(30px) scale(1.12); color: var(--red); }
+  65%  { transform: translateY(6px) rotateY(-8deg) translateZ(-8px) scale(.96); }
+  100% { transform: translateY(0) rotateY(0) rotateX(0) translateZ(0); }
+}
+
+/* 副标题逐词淡入 */
+.hero p .word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(8px);
+  animation: wordIn .7s ease forwards;
+  animation-play-state: paused;
+}
+body.ready .hero p .word { animation-play-state: running; }
+@keyframes wordIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* 按钮与提示文字也随加载完成淡入 */
+.read-btn { opacity: 0; }
+body.ready .read-btn { animation: wordIn .8s ease .9s forwards; }
+.hero .hero-note {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 11px;
+  letter-spacing: .16em;
+  color: var(--red);
+  opacity: 0;
+  animation: wordIn .8s ease 1.1s forwards;
+}
+
+/* 导航文字 hover 下划线展开 */
+.topbar nav a:not(.social):not(.subscribe) { position: relative; }
+.topbar nav a:not(.social):not(.subscribe)::after {
+  content: ""; position: absolute; left: 0; bottom: 2px; width: 100%; height: 1px;
+  background: currentColor; transform: scaleX(0); transform-origin: right;
+  transition: transform .35s var(--ease);
+}
+.topbar nav a:not(.social):not(.subscribe):hover::after { transform: scaleX(1); transform-origin: left; }
+
+/* Read the blog：与咨询按钮同款——长方形原地切短 + 圆形箭头右移分离 */
+@property --read-pr {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 52px;
+}
+.read-btn {
+  --read-pr: 52px;
+  position: relative;
+  display: inline-flex; align-items: center; margin-top: 38px;
+  padding: 10px var(--read-pr) 10px 22px;
+  background: #1b1b18; color: #fff; border-radius: 8px; font-size: 15px; text-decoration: none;
+  pointer-events: auto;
+  transition: --read-pr .38s cubic-bezier(.4,0,.2,1), background .3s, transform .3s var(--ease);
+}
+.read-label { white-space: nowrap; }
+.read-arrow {
+  position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+  width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 16px;
+  background: rgba(255,255,255,.16);
+  transition: transform .45s cubic-bezier(.22,1,.36,1), right .45s cubic-bezier(.22,1,.36,1), background .3s;
+}
+body.night .read-btn { background: #ece9df; color: #1b1b18; }
+body.night .read-arrow { background: rgba(27,27,24,.14); }
+/* 悬停：长方形原地切短，圆形箭头向右移出并变红，留间隙不重叠 */
+.read-btn:hover { --read-pr: 18px; transform: translateY(-2px); }
+.read-btn:hover .read-arrow { right: -38px; transform: translateY(-50%) scale(1.12); background: var(--red); color: #fff; }
+
+/* ---------- 底部 ---------- */
+.bottombar {
+  position: fixed; z-index: 5; left: 50%; bottom: 26px; transform: translateX(-50%);
+  width: min(720px, calc(100vw - 48px)); display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity .8s var(--ease) .8s; pointer-events: none;
+}
+.bottombar.show { opacity: 1; }
+.track { position: absolute; left: 0; right: 0; bottom: 34px; }
+.track-bar { position: relative; height: 2px; background: rgba(47,46,40,.16); border-radius: 2px; }
+body.night .track-bar { background: rgba(233,236,246,.22); }
+.track-seg { position: absolute; left: 0; top: 0; height: 100%; background: rgba(47,46,40,.45); border-radius: 2px; }
+body.night .track-seg { background: rgba(233,236,246,.58); }
+.track-thumb {
+  position: absolute; top: 50%; left: 0; width: 8px; height: 8px; margin: -4px 0 0 -4px;
+  border-radius: 50%; background: var(--red); box-shadow: 0 0 0 4px rgba(181,70,60,.14);
+}
+.drag-hint { display: flex; align-items: center; gap: 9px; font-size: 12px; color: #8a8578; letter-spacing: .02em; }
+body.night .drag-hint { color: #a8b4cf; }
+.drag-hint .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 4px rgba(181,70,60,.13); }
+.turn-arrows { position: absolute; right: 0; bottom: -6px; display: flex; gap: 14px; pointer-events: auto; }
+.turn-arrows button {
+  width: 30px; height: 30px; border: 0; background: none; color: #7d786c;
+  font: 20px/1 Georgia, serif; cursor: pointer; transition: color .2s, transform .2s;
+}
+body.night .turn-arrows button { color: #a8b4cf; }
+.turn-arrows button:hover { color: var(--ink); transform: scale(1.15); }
+
+/* ---------- 控件 ---------- */
+.controls {
+  position: fixed; z-index: 5; right: clamp(16px, 3vw, 42px); bottom: 70px;
+  display: flex; opacity: 0; transition: opacity .8s var(--ease) 1s;
+}
+body.ready .controls { opacity: 1; }
+.ctl-group {
+  display: flex; align-items: center; gap: 6px; padding: 5px;
+  border: 1px solid rgba(47,46,40,.12); border-radius: 999px;
+  background: rgba(251,248,241,.7); backdrop-filter: blur(8px);
+}
+body.night .ctl-group { border-color: rgba(233,236,246,.16); background: rgba(12,22,48,.6); }
+.ctl-group button {
+  width: 30px; height: 30px; border: 0; border-radius: 50%; background: transparent; color: var(--ink);
+  font: 19px/1 Georgia, serif; cursor: pointer; transition: background .2s, transform .2s;
+}
+.ctl-group button:hover { background: rgba(47,46,40,.09); transform: scale(1.08); }
+body.night .ctl-group button:hover { background: rgba(233,236,246,.14); }
+.ctl-label { font-size: 10px; color: var(--ink-soft); padding: 0 2px; letter-spacing: .1em; }
+
+/* 语言切换 */
+.lang-switch {
+  min-width: 36px; height: 30px; padding: 0 8px;
+  border: 1px solid rgba(47,46,40,.28); border-radius: 5px;
+  background: transparent; color: var(--ink);
+  font: 12px 'Fraunces', Georgia, serif; cursor: pointer;
+}
+body.night .lang-switch { border-color: rgba(233,236,246,.3); }
+.lang-switch:hover { background: rgba(47,46,40,.08); }
+body.night .lang-switch:hover { background: rgba(233,236,246,.1); }
+
+/* ---------- 加载 ---------- */
+#loading {
+  position: fixed; inset: 0; z-index: 20; display: grid; place-items: center;
+  background: var(--paper); transition: opacity .8s var(--ease), visibility .8s;
+}
+#loading.done { opacity: 0; visibility: hidden; }
+.loading-card { text-align: center; }
+.spinner {
+  width: 34px; height: 34px; margin: 0 auto 18px;
+  border: 2px solid rgba(59,58,50,.15); border-top-color: var(--red);
+  border-radius: 50%; animation: spin .9s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.loading-text { font-size: 13px; color: var(--ink-soft); letter-spacing: .18em; }
+.progress-track { width: 160px; height: 2px; margin: 14px auto 0; background: rgba(59,58,50,.12); border-radius: 2px; overflow: hidden; }
+.progress { height: 100%; width: 0%; background: var(--red); transition: width .3s ease; }
+
+@media (max-width: 720px) {
+  .topbar nav a:not(.subscribe) { display: none; }
+  .hero h1 { font-size: clamp(40px, 11vw, 64px); }
+  .hero p { font-size: 13px; }
+  .controls { bottom: 66px; right: 14px; }
+}
+
+
+/* 咨询卡片：锚定在按钮下方的展开面板 */
+.consult-pop {
+  position: fixed; z-index: 120; width: 400px;
+  background: #fff; color: #2f2e28;
+  border: 1px solid rgba(47,46,40,.1);
+  border-radius: 12px;
+  box-shadow: 0 18px 50px rgba(30,26,20,.18), 0 2px 8px rgba(30,26,20,.06);
+  padding: 22px;
+  opacity: 0; transform: translateY(-8px) scale(.98);
+  transition: opacity .25s var(--ease), transform .3s var(--ease);
+  pointer-events: none; visibility: hidden;
+}
+body.night .consult-pop { background: #fbf8f2; color: #2f2e28; border-color: rgba(47,46,40,.1); }
+.consult-pop.show { visibility: visible; pointer-events: auto; }
+.consult-pop.in { opacity: 1; transform: translateY(0) scale(1); }
+.consult-pop-kicker {
+  font-size: 10px; letter-spacing: .18em; text-transform: uppercase;
+  color: #8a8578; margin-bottom: 10px;
+}
+.consult-pop-title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 27px; line-height: 1.08; letter-spacing: -.02em;
+  margin-bottom: 10px; white-space: pre-line;
+  color: #2f2e28;
+}
+.consult-pop-desc:empty { display: none; }
+.consult-pop-desc { font-family: Georgia, serif; font-size: 13px; line-height: 1.55; color: #6c6a60; margin: 0 0 16px; }
+.consult-pop-actions { display: flex; gap: 8px; align-items: stretch; }
+.consult-pop-input { cursor: pointer; }
+.consult-pop-input {
+  flex: 1; min-width: 0; padding: 10px 12px;
+  border: 1px solid rgba(47,46,40,.3); border-radius: 6px;
+  background: transparent; color: #2f2e28; font-family: Georgia, serif; font-size: 10.5px;
+}
+.consult-pop-input:focus { outline: none; border-color: var(--red); border-bottom-width: 2px; }
+.consult-pop-join {
+  padding: 0 18px; border: 0; border-radius: 6px; cursor: pointer;
+  background: var(--red); color: #fff; font-family: Georgia, serif; font-size: 14px;
+}
+.consult-pop-foot { font-size: 11px; color: #8a8578; margin-top: 12px; }
+
+@media (max-width: 760px) {
+  .consult-pop { width: min(400px, calc(100vw - 24px)); }
+}
+
+
+/* 圆形邮件按钮（与咨询按钮成组） */
+.consult-mail-btn {
+  width: 40px; height: 40px; flex: 0 0 40px;
+  display: grid; place-items: center;
+  border: 0; border-radius: 50%;
+  background: var(--red); color: #fff;
+  font-size: 16px; cursor: pointer;
+  transition: transform .25s var(--ease), filter .25s;
+}
+.consult-mail-btn:hover { transform: scale(1.08); filter: brightness(1.08); }
+
+
+/* 左上角花朵弹出的导航菜单 */
+.flower-menu {
+  position: fixed; top: 76px; left: 22px; z-index: 130;
+  opacity: 0; transform: translateY(-8px) scale(.98);
+  transition: opacity .25s var(--ease), transform .3s var(--ease);
+  pointer-events: none; visibility: hidden;
+}
+.flower-menu.show { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; visibility: visible; }
+.flower-menu-card {
+  min-width: 250px; padding: 8px;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid rgba(47,46,40,.14); border-radius: 10px;
+  box-shadow: 0 16px 44px rgba(30,26,20,.18);
+}
+body.night .flower-menu-card { border-color: rgba(233,236,246,.18); box-shadow: 0 16px 44px rgba(0,0,0,.4); }
+.flower-menu-item {
+  position: relative;
+  display: flex; align-items: center; gap: 12px;
+  padding: 11px 12px; border-radius: 7px;
+  text-decoration: none; color: var(--ink);
+  transition: background .2s;
+}
+.flower-menu-item:hover { background: rgba(47,46,40,.07); }
+body.night .flower-menu-item:hover { background: rgba(233,236,246,.1); }
+.flower-menu-icon { width: 26px; height: 26px; object-fit: contain; flex: 0 0 26px; }
+.flower-menu-label { flex: 1; font-size: 15px; }
+/* ARCHITECTES / Cybernotes：普通字体、加深黑色 */
+.flower-menu-item.menu-architectes .flower-menu-label,
+.flower-menu-item.menu-cybernotes .flower-menu-label {
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #1a1a18;
+  text-shadow: none;
+  letter-spacing: 0;
+}
+.flower-menu-item.menu-architectes:hover .flower-menu-label,
+.flower-menu-item.menu-cybernotes:hover .flower-menu-label { color: #000; }
+/* 夜晚：菜单文字变白色，黑色神庙图标反转为白色 */
+body.night .menu-architectes .flower-menu-icon { filter: invert(1) brightness(1.6); }
+body.night .flower-menu-item.menu-architectes .flower-menu-label,
+body.night .flower-menu-item.menu-cybernotes .flower-menu-label { color: #f5f3ed; }
+body.night .flower-menu-item.menu-architectes:hover .flower-menu-label,
+body.night .flower-menu-item.menu-cybernotes:hover .flower-menu-label { color: #fff; }
+.flower-menu-arrow { font-size: 13px; color: var(--ink-soft); }

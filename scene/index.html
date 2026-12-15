@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>The Quiet Corner — 一片永不枯萎的手绘数字草地 | Philippe</title>
+<link rel="icon" type="image/png" href="./assets/wildflower2.png" />
+<link rel="stylesheet" href="./style.css?v=20261117d" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/": "./vendor/"
+  }
+}
+</script>
+    <meta name="description" content="The Quiet Corner 是 Philippe 建造的交互式手绘草地：滚轮转动地形、昼夜流转、萤火虫在草丛明灭。献给鱿鱼萌萌与那段关于猫的记忆。用 Blender、Three.js 与 Web Audio 制作。" />
+    <meta name="keywords" content="The Quiet Corner, Philippe, 数字草地, 手绘草地, Blender, Three.js, 交互网站, 鱿鱼萌萌, 猫, 昼夜系统, 萤火虫, 数字花园" />
+    <meta name="author" content="Philippe" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://leechuihui.github.io/Leechuihui/" />
+    <meta property="og:site_name" content="The Quiet Corner" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The Quiet Corner — 一片永不枯萎的手绘数字草地 | Philippe" />
+    <meta property="og:description" content="The Quiet Corner 是 Philippe 建造的交互式手绘草地：滚轮转动地形、昼夜流转、萤火虫在草丛明灭。献给鱿鱼萌萌与那段关于猫的记忆。用 Blender、Three.js 与 Web Audio 制作。" />
+    <meta property="og:url" content="https://leechuihui.github.io/Leechuihui/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Quiet Corner — 一片永不枯萎的手绘数字草地 | Philippe" />
+    <meta name="twitter:description" content="The Quiet Corner 是 Philippe 建造的交互式手绘草地：滚轮转动地形、昼夜流转、萤火虫在草丛明灭。献给鱿鱼萌萌与那段关于猫的记忆。用 Blender、Three.js 与 Web Audio 制作。" />
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebSite","name":"The Quiet Corner","alternateName":"安静的角落","description":"Philippe 的交互式手绘数字草地，献给鱿鱼萌萌。","author":{"@type":"Person","name":"Philippe"},"inLanguage":["zh-CN","en"],"url":"https://blog.bgcbuilding.com/"}
+    </script>
+</head>
+<body>
+
+  <div class="sky"><div class="sky-dusk"></div><div class="sky-night"></div></div>
+  <div class="grain"></div>
+  <div id="stage" aria-label="可交互的三维草地场景"></div>
+
+  <!-- 顶部导航 -->
+  <header class="topbar">
+    <div class="brand-mark"><img src="./assets/wildflower2.png" alt="野花" /></div>
+    <nav>
+      <button id="sun-toggle" class="icon-btn sun-morph" data-i18n-title="sun.down" title="把太阳落下" aria-label="切换昼夜">
+        <span class="sun-body"><span class="sun-cut"></span></span>
+        <span class="sun-rays"></span>
+      </button>
+      <a href="https://blog.bgcbuilding.com/posts.html" data-i18n="nav.posts">文章</a>
+      <a class="social" href="https://x.com/ChuihuiLee" target="_blank" rel="noopener" title="X / Twitter">X</a>
+      <a class="social" href="https://www.linkedin.com/in/chuihui-lee-8b8789a0/" target="_blank" rel="noopener" title="LinkedIn">in</a>
+      <a class="subscribe" href="#"><span class="subscribe-label" data-i18n="nav.consult">咨询</span><span class="subscribe-mail">&#9993;</span></a>
+    </nav>
+  </header>
+
+  <!-- 主标题 -->
+  <section class="hero">
+    <div class="title-line">
+      <h1>The Quiet Corner</h1><span class="really-extra really-q" aria-hidden="true">&#65311;</span>
+      <div class="title-fireflies" aria-hidden="true"></div>
+    </div>
+    <p data-i18n="hero.subtitle">Architecture, system，AI，and quiet corner for old days .</p>
+    <a class="read-btn" href="https://blog.bgcbuilding.com/posts.html"><span class="read-label" data-i18n="hero.read">阅读博客</span><span class="read-arrow">&#8594;</span></a>
+  </section>
+
+  <!-- 底部：拖动提示 + 左右箭头 -->
+  <div id="hint" class="bottombar">
+    <div class="track"><div class="track-bar"><div class="track-seg"></div><div class="track-thumb"></div></div></div>
+    <div class="drag-hint"><span class="dot"></span> <span data-i18n="drag.turn">拖动旋转</span></div>
+    <div class="turn-arrows">
+      <button id="turn-left" title="向左转">&#8592;</button>
+      <button id="turn-right" title="向右转">&#8594;</button>
+    </div>
+  </div>
+
+  <!-- 底部控件：缩放按钮（与 Drag to turn 同一行） -->
+  <div class="controls">
+    <div class="ctl-group">
+      <button id="zoom-out" title="缩小">&#8722;</button>
+      <button id="zoom-in" title="放大">&#43;</button>
+      <button id="reset" title="复位">&#8635;</button>
+    </div>
+  </div>
+
+  <script type="module">
+    import { mountConsult } from './consult.js?v=20261117d';
+    import { mountFlowerMenu } from './flower-menu.js?v=20261117e';
+    mountConsult();
+    mountFlowerMenu();
+  </script>
+  <script type="module" src="./main.js?v=20261118fix"></script>
+  <div class="seo-text" aria-hidden="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">
+    <h2>The Quiet Corner — 交互式手绘数字草地</h2>
+    <p>The Quiet Corner 是 Philippe 用 Blender 与 Three.js 制作的交互式手绘草地网站，献给鱿鱼萌萌。访客可以滚动鼠标旋转整片地形，切换昼夜，观看随风摇曳的草、盛开的野花与夜色中的萤火虫。这是一个关于猫、记忆与自我治愈的数字角落，支持中英双语，并配有文章博客。</p>
+  </div>
+</body>
+</html>
