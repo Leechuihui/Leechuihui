@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner.svg" width="100%" alt="Leechuihui — 架构师 · 网络安全">
+  <img src="assets/banner.svg" width="100%" alt="Leechuihui — 建筑师 · 安全">
 </picture>
 
 <br>
 
-[![Website](https://img.shields.io/badge/WEBSITE-blog.bgcbuilding.com-F8F8F2?style=flat-square&labelColor=673065)](https://blog.bgcbuilding.com)
-[![FreeHarbor](https://img.shields.io/badge/FREEHARBOR-leechuihui.github.io%2FFreeHarbor-F8F8F2?style=flat-square&labelColor=767B23)](https://leechuihui.github.io/FreeHarbor/)
-[![GitHub](https://img.shields.io/badge/GITHUB-%40Leechuihui-F8F8F2?style=flat-square&labelColor=26241C)](https://github.com/Leechuihui)
+<a href="https://blog.bgcbuilding.com"><img src="assets/pill-website.svg" width="176" height="22" alt="博客"></a>
+<a href="https://leechuihui.github.io/FreeHarbor/"><img src="assets/pill-freeharbor.svg" width="176" height="22" alt="FreeHarbor"></a>
+<a href="https://github.com/Leechuihui"><img src="assets/pill-github.svg" width="176" height="22" alt="GitHub"></a>
 
 [English](README.md) &nbsp;·&nbsp; **简体中文**
 
@@ -21,13 +21,25 @@
 
 ## 关于
 
-科班建筑，实战安全。我做一些小而锋利的工具，然后把它们写清楚：双语文档、锁死的版本、校验值，以及一个不需要开口问人就能读懂的页面。
+科班建筑，实战安全。在我这里两者是同一种手艺：先把受力想清楚，再落笔砌墙；最后把接缝收掉，让用的人不必再想它。建筑教我结构与图纸，安全教我对手与证据。产出的东西很小：工具、系统，以及不需要开口问人就能读懂的双语说明。
 
 <p align="center"><img src="assets/seal.svg" width="112" alt="Leechuihui 印章"></p>
 
+<img src="assets/elevation.svg" width="100%" alt="建筑立面 · PLATE II">
+
 <img src="assets/divider.svg" width="100%" alt="">
 
-<p align="center"><sub>Ⅱ &nbsp;·&nbsp; 代 表 作 品</sub></p>
+<p align="center"><sub>Ⅱ &nbsp;·&nbsp; 两 条 实 践</sub></p>
+
+## 两条实践
+
+| 建筑 | 安全与系统 |
+|:--|:--|
+| SketchUp 插件、BIM 文档、施工图、工地，以及只有平面图才知道的那个安静角落。 | 出网验证、后渗透框架、OSINT 流水线，以及能无人值守连跑三小时的基础设施。 |
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<p align="center"><sub>Ⅲ &nbsp;·&nbsp; 代 表 作 品</sub></p>
 
 ## 代表作品
 
@@ -42,13 +54,13 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<p align="center"><sub>Ⅲ &nbsp;·&nbsp; 数 据</sub></p>
+<p align="center"><sub>Ⅳ &nbsp;·&nbsp; 数 据</sub></p>
 
 ## 数据
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Leechuihui&show_icons=true&include_all_commits=true&count_private=true&bg_color=F8F8F2&title_color=673065&text_color=666666&icon_color=767B23&border_color=E5E1D6" alt="GitHub 统计" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leechuihui&layout=compact&langs_count=8&bg_color=F8F8F2&title_color=673065&text_color=666666&border_color=E5E1D6" alt="常用语言" width="44%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leechuihui&layout=compact&langs_count=8&bg_color=F8F8F2&title_color=673065&text_color=666666&border_color=E5E1D6" alt="常用语言" width="48%">
 </p>
 
 <p align="center">
@@ -57,7 +69,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<p align="center"><sub>Ⅳ &nbsp;·&nbsp; 全 部 公 开 仓 库</sub></p>
+<p align="center"><sub>Ⅴ &nbsp;·&nbsp; 全 部 公 开 仓 库</sub></p>
 
 ## 全部公开仓库
 
@@ -86,15 +98,15 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<p align="center"><sub>Ⅴ &nbsp;·&nbsp; 技 术 栈</sub></p>
+<p align="center"><sub>Ⅵ &nbsp;·&nbsp; 技 术 栈</sub></p>
 
 ## 技术栈
 
-`Python` · `Node.js` · `Go` · `Cloudflare Workers` · `Bash` · `Xray / V2Ray 生态`
+`Python` · `Node.js` · `Go` · `Cloudflare Workers` · `Bash` · `SketchUp / Ruby` · `Xray / V2Ray 生态`
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<p align="center"><sub>Ⅵ &nbsp;·&nbsp; 联 系</sub></p>
+<p align="center"><sub>Ⅶ &nbsp;·&nbsp; 联 系</sub></p>
 
 ## 联系
 
@@ -103,7 +115,7 @@
 - 任何仓库下开 Issue 都可以找到我
 
 <div align="center">
-<img src="assets/quote.svg" width="92%" alt="安静地造，频繁地交付">
+<img src="assets/quote.svg" width="100%" alt="先立结构，再藏接缝">
 </div>
 
 <div align="center">
