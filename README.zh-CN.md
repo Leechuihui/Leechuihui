@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner.svg" width="100%" alt="Leechuihui — 建筑师 · 安全">
+  <img src="assets/banner.svg" width="100%" alt="Architecture · Security · Systems">
 </picture>
 
 <br>
@@ -59,12 +59,8 @@
 ## 数据
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Leechuihui&show_icons=true&include_all_commits=true&count_private=true&bg_color=F8F8F2&title_color=673065&text_color=666666&icon_color=767B23&border_color=E5E1D6" alt="GitHub 统计" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leechuihui&layout=compact&langs_count=8&bg_color=F8F8F2&title_color=673065&text_color=666666&border_color=E5E1D6" alt="常用语言" width="48%">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Leechuihui&background=F8F8F2&border=E5E1D6&stroke=E5E1D6&ring=673065&fire=767B23&currStreakNum=26241C&sideNums=26241C&currStreakLabel=673065&sideLabels=666666&dates=999999" alt="连续贡献" width="70%">
+  <img src="https://github-readme-stats.vercel.app/api?username=Leechuihui&show_icons=true&include_all_commits=true&count_private=true&bg_color=E7DFEE&title_color=673065&text_color=6B6270&icon_color=767B23&border_color=D9CFE0" alt="GitHub stats" width="467" height="195">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leechuihui&layout=compact&langs_count=8&card_width=467&bg_color=E7DFEE&title_color=673065&text_color=6B6270&icon_color=767B23&border_color=D9CFE0" alt="Top languages" width="467" height="195">
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
