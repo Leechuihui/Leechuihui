@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/scene-night.svg">
-  <img src="assets/scene-day.svg" width="100%" alt="The Quiet Corner — hand-drawn digital meadow">
-</picture>
+<p>
+  <img src="assets/scene.svg" width="100%" alt="The Quiet Corner — 手绘数字草地（昼夜循环）">
+</p>
 
 <br>
 
