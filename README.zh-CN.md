@@ -1,10 +1,8 @@
 <div align="center">
 
-<a href="https://leechuihui.github.io/Leechuihui/">
-  <img src="assets/scene-real.svg" width="100%" alt="The Quiet Corner — 手绘数字草地（真实 Three.js 场景 · 昼夜循环）">
-</a>
+<img src="assets/scene-real.svg" width="100%" alt="The Quiet Corner — 手绘数字草地（真实 Three.js 场景 · 昼夜循环）">
 
-**拖动旋转 · 昼夜切换 · 萤火虫** &nbsp;→&nbsp; [进入交互场景](https://leechuihui.github.io/Leechuihui/)
+**拖动旋转 · 昼夜切换 · 萤火虫** &nbsp;→&nbsp; [在博客里玩交互版](https://blog.bgcbuilding.com/)
 
 <br>
 
