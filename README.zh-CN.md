@@ -59,19 +59,8 @@
 ## 数据
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Leechuihui&label=PROFILE%20VIEWS&color=673065&style=flat-square" width="176" height="20" alt="主页访问">  <img src="https://img.shields.io/github/stars/Leechuihui?label=TOTAL%20STARS&affiliations=OWNER&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="累计星标">  <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/total?label=DOWNLOADS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="总下载">  <img src="https://img.shields.io/github/followers/Leechuihui?label=FOLLOWERS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="关注者">
+  <img src="https://komarev.com/ghpvc/?username=Leechuihui&label=PROFILE%20VIEWS&color=673065&style=flat-square" width="176" height="20" alt="主页访问">  <img src="https://img.shields.io/github/stars/Leechuihui?label=TOTAL%20STARS&affiliations=OWNER&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="累计星标">  <img src="https://img.shields.io/github/followers/Leechuihui?label=FOLLOWERS&style=flat-square&labelColor=673065&color=E7DFEE" width="176" height="20" alt="关注者">
 </p>
-
-**客户端下载量** &nbsp;·&nbsp; 来自 FreeHarbor `clients` 发布包的实时统计
-
-| 客户端 | 平台 | 下载量 |
-|:--|:--|:--|
-| Clash Verge 2.6.0 | Windows · x64 installer | <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/Clash.Verge_2.6.0_x64-setup.exe?label=DOWNLOAD&style=flat-square&labelColor=767B23&color=E7DFEE" width="150" height="20" alt="Windows x64 downloads"> |
-| Clash Verge 2.6.0 | macOS · Apple Silicon | <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/Clash.Verge_2.6.0_aarch64.dmg?label=DOWNLOAD&style=flat-square&labelColor=767B23&color=E7DFEE" width="150" height="20" alt="macOS ARM downloads"> |
-| Clash Verge 2.6.0 | macOS · Intel | <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/Clash.Verge_2.6.0_x64.dmg?label=DOWNLOAD&style=flat-square&labelColor=767B23&color=E7DFEE" width="150" height="20" alt="macOS Intel downloads"> |
-| Clash Verge 2.6.0 | Linux · amd64 | <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/Clash.Verge_2.6.0_amd64.deb?label=DOWNLOAD&style=flat-square&labelColor=767B23&color=E7DFEE" width="150" height="20" alt="Linux downloads"> |
-| v2rayN | Windows · 64-bit | <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/v2rayN-windows-64.zip?label=DOWNLOAD&style=flat-square&labelColor=767B23&color=E7DFEE" width="150" height="20" alt="v2rayN downloads"> |
-| v2rayNG | Android · universal APK | <img src="https://img.shields.io/github/downloads/Leechuihui/FreeHarbor/v2rayNG_2.3.15-fdroid_universal.apk?label=DOWNLOAD&style=flat-square&labelColor=767B23&color=E7DFEE" width="150" height="20" alt="v2rayNG downloads"> |
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Leechuihui&show_icons=true&include_all_commits=true&count_private=true&bg_color=E7DFEE&title_color=673065&text_color=6B6270&icon_color=767B23&border_color=D9CFE0" alt="GitHub 统计" width="467" height="195">
