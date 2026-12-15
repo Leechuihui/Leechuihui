@@ -6,7 +6,6 @@
 
 Trained as an architect, working in security. Both are the same craft here: understand the load path before you draw the wall, then hide the seams so nobody has to think about them. What comes out is small — tools, systems, and writing that can be read cold.
 
-**Selected work** — [FreeHarbor](https://github.com/Leechuihui/FreeHarbor) · [umbra](https://github.com/Leechuihui/umbra) · [HashWizard](https://github.com/Leechuihui/HashWizard) · [ONSINT](https://github.com/Leechuihui/ONSINT) · [cloud-mail-plus](https://github.com/Leechuihui/cloud-mail-plus)
 
 ## Signals
 
