@@ -1,74 +1,116 @@
-[English](README.md) | **简体中文**
+<div align="center">
 
-# 🌊 Leechuihui
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner.svg" width="100%" alt="Leechuihui — 架构师 · 网络安全">
+</picture>
 
-**架构师 / 网络安全** — 专注于打造凭借真正实用价值赢得 Star 的工具。🌐 [blog.bgcbuilding.com](https://blog.bgcbuilding.com)
+<br>
 
-[![🌊 FreeHarbor](https://github-readme-stats.vercel.app/api/pin/?username=Leechuihui&repo=FreeHarbor&theme=dark)](https://github.com/Leechuihui/FreeHarbor)
-[![HashWizard](https://github-readme-stats.vercel.app/api/pin/?username=Leechuihui&repo=HashWizard&theme=dark)](https://github.com/Leechuihui/HashWizard)
+[![Website](https://img.shields.io/badge/WEBSITE-blog.bgcbuilding.com-F8F8F2?style=flat-square&labelColor=673065)](https://blog.bgcbuilding.com)
+[![FreeHarbor](https://img.shields.io/badge/FREEHARBOR-leechuihui.github.io%2FFreeHarbor-F8F8F2?style=flat-square&labelColor=767B23)](https://leechuihui.github.io/FreeHarbor/)
+[![GitHub](https://img.shields.io/badge/GITHUB-%40Leechuihui-F8F8F2?style=flat-square&labelColor=26241C)](https://github.com/Leechuihui)
 
-![streak](https://streak-stats.demolab.com?user=Leechuihui&theme=dark&hide_border=true)
+[English](README.md) &nbsp;·&nbsp; **简体中文**
 
-## 📊 Activity
+</div>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Leechuihui&theme=github_dark" alt="profile summary" width="98%">
-</p>
+<img src="assets/divider.svg" width="100%" alt="">
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Leechuihui&theme=github_dark" alt="stats" width="32%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Leechuihui&theme=github_dark" alt="languages by repo" width="32%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Leechuihui&theme=github_dark" alt="languages by commit" width="32%">
-</p>
+<p align="center"><sub>Ⅰ &nbsp;·&nbsp; 关 于</sub></p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/Leechuihui" alt="contribution chart" width="98%">
-</p>
+## 关于
 
-## 🚀 置顶作品
+科班建筑，实战安全。我做一些小而锋利的工具，然后把它们写清楚：双语文档、锁死的版本、校验值，以及一个不需要开口问人就能读懂的页面。
+
+<p align="center"><img src="assets/seal.svg" width="112" alt="Leechuihui 印章"></p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<p align="center"><sub>Ⅱ &nbsp;·&nbsp; 代 表 作 品</sub></p>
+
+## 代表作品
 
 | 项目 | 简介 |
-|---|---|
-| 🌊 **[FreeHarbor](https://github.com/Leechuihui/FreeHarbor)** | 免费 VPN 节点订阅，每 3 小时自动更新，并经真实出口检测验证。含在线站点与中英双语指南。 |
-| 🔓 **[HashWizard](https://github.com/Leechuihui/HashWizard)** | 纯 Python 编写的交互式密码哈希破解工具 |
-| 🕵️ **[ONSINT](https://github.com/Leechuihui/ONSINT)** | 开源网络情报工具箱 |
-| 🛰 **[umbra](https://github.com/Leechuihui/umbra)** | 后渗透利用框架（双语） |
-| 📧 **[cloud-mail-plus](https://github.com/Leechuihui/cloud-mail-plus)** | 基于 Cloudflare Workers 的邮件平台 |
+|:--|:--|
+| **[FreeHarbor](https://github.com/Leechuihui/FreeHarbor)** | 免费 VPN 节点订阅，真实出网验证，每 3 小时自动刷新。 |
+| **[umbra](https://github.com/Leechuihui/umbra)** | 后渗透框架，团队服务端中英双语。 |
+| **[HashWizard](https://github.com/Leechuihui/HashWizard)** | 纯 Python 的交互式密码哈希破解工具。 |
+| **[ONSINT](https://github.com/Leechuihui/ONSINT)** | 开源网络与社会情报工具箱。 |
+| **[reverse-skill-pro](https://github.com/Leechuihui/reverse-skill-pro)** | 逆向工程与 CTF 技能树。 |
+| **[cloud-mail-plus](https://github.com/Leechuihui/cloud-mail-plus)** | 跑在 Cloudflare Workers 上的完整邮件平台。 |
 
-## 📚 全部公开仓库（按首次发布时间，最新在上）
+<img src="assets/divider.svg" width="100%" alt="">
 
-[English](README.md#-all-public-repos--newest-first--全部公开仓库按首次发布时间最新在上) | 中文
+<p align="center"><sub>Ⅲ &nbsp;·&nbsp; 数 据</sub></p>
+
+## 数据
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Leechuihui&show_icons=true&include_all_commits=true&count_private=true&bg_color=F8F8F2&title_color=673065&text_color=666666&icon_color=767B23&border_color=E5E1D6" alt="GitHub 统计" width="48%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leechuihui&layout=compact&langs_count=8&bg_color=F8F8F2&title_color=673065&text_color=666666&border_color=E5E1D6" alt="常用语言" width="44%">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Leechuihui&background=F8F8F2&border=E5E1D6&stroke=E5E1D6&ring=673065&fire=767B23&currStreakNum=26241C&sideNums=26241C&currStreakLabel=673065&sideLabels=666666&dates=999999" alt="连续贡献" width="70%">
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<p align="center"><sub>Ⅳ &nbsp;·&nbsp; 全 部 公 开 仓 库</sub></p>
+
+## 全部公开仓库
+
+按首次发布时间，最新在上。
 
 | # | 仓库 | 发布时间 | 语言 | 双语入口 |
 |---|---|---|---|---|
-| 1 | 🌊 [FreeHarbor](https://github.com/Leechuihui/FreeHarbor) | 2026-11-20 | HTML | [EN](https://github.com/Leechuihui/FreeHarbor/blob/main/README.md) · [中文](https://github.com/Leechuihui/FreeHarbor/blob/main/README.zh-CN.md) |
-| 2 | 🛰 [umbra](https://github.com/Leechuihui/umbra) | 2026-11-19 | TypeScript | [EN](https://github.com/Leechuihui/umbra/blob/main/README.md) · [中文](https://github.com/Leechuihui/umbra/blob/main/README.zh-CN.md) |
-| 3 | 🎓 [UoL-CS-Assignments](https://github.com/Leechuihui/UoL-CS-Assignments) | 2026-08-25 | JavaScript | [EN](https://github.com/Leechuihui/UoL-CS-Assignments/blob/main/README.md) · [中文](https://github.com/Leechuihui/UoL-CS-Assignments/blob/main/README.zh-CN.md) |
-| 4 | 👤 [Leechuihui](https://github.com/Leechuihui/Leechuihui)（本页） | 2026-08-24 | — | [EN](https://github.com/Leechuihui/Leechuihui/blob/main/README.md) · [中文](https://github.com/Leechuihui/Leechuihui/blob/main/README.zh-CN.md) |
-| 5 | 🧠 [reverse-skill-pro](https://github.com/Leechuihui/reverse-skill-pro) | 2026-08-24 | PowerShell | [EN](https://github.com/Leechuihui/reverse-skill-pro/blob/main/README.md) · [中文](https://github.com/Leechuihui/reverse-skill-pro/blob/main/README.zh-CN.md) |
-| 6 | 🔓 [HashWizard](https://github.com/Leechuihui/HashWizard) | 2026-08-17 | Python | [EN](https://github.com/Leechuihui/HashWizard/blob/main/README.md) · [中文](https://github.com/Leechuihui/HashWizard/blob/main/README.zh-CN.md) |
-| 7 | 📡 [LanShare-](https://github.com/Leechuihui/LanShare-) | 2026-07-25 | Python | [EN](https://github.com/Leechuihui/LanShare-/blob/main/README.md) · [中文](https://github.com/Leechuihui/LanShare-/blob/main/README.zh-CN.md) |
-| 8 | 📧 [cloud-mail-plus](https://github.com/Leechuihui/cloud-mail-plus) | 2026-05-28 | JavaScript | [EN](https://github.com/Leechuihui/cloud-mail-plus/blob/main/README.md) · [中文](https://github.com/Leechuihui/cloud-mail-plus/blob/main/README.zh-CN.md) |
-| 9 | 💥 [dnsdrdos](https://github.com/Leechuihui/dnsdrdos) | 2026-05-24 | C | [EN](https://github.com/Leechuihui/dnsdrdos/blob/main/README.md) · [中文](https://github.com/Leechuihui/dnsdrdos/blob/main/README.zh-CN.md) |
-| 10 | 🔍 [nsediscover.py](https://github.com/Leechuihui/nsediscover.py) | 2026-05-24 | Python | [EN](https://github.com/Leechuihui/nsediscover.py/blob/main/README.md) · [中文](https://github.com/Leechuihui/nsediscover.py/blob/main/README.zh-CN.md) |
-| 11 | 🌐 [NS-BIND9](https://github.com/Leechuihui/NS-BIND9) | 2026-05-24 | Config | [EN](https://github.com/Leechuihui/NS-BIND9/blob/main/README.md) · [中文](https://github.com/Leechuihui/NS-BIND9/blob/main/README.zh-CN.md) |
-| 12 | 🔗 [LinkedInt.py](https://github.com/Leechuihui/LinkedInt.py) | 2026-05-19 | Python | [EN](https://github.com/Leechuihui/LinkedInt.py/blob/main/README.md) · [中文](https://github.com/Leechuihui/LinkedInt.py/blob/main/README.zh-CN.md) |
-| 13 | 🕵️ [osint_hunter_pro](https://github.com/Leechuihui/osint_hunter_pro) | 2026-05-16 | Python | [EN](https://github.com/Leechuihui/osint_hunter_pro/blob/main/README.md) · [中文](https://github.com/Leechuihui/osint_hunter_pro/blob/main/README.zh-CN.md) |
-| 14 | 📨 [ONSINT](https://github.com/Leechuihui/ONSINT) | 2026-05-10 | Python | [EN](https://github.com/Leechuihui/ONSINT/blob/main/README.md) · [中文](https://github.com/Leechuihui/ONSINT/blob/main/README.zh-CN.md) |
-| 15 | 🎓 [UoL-CS--Algorithms](https://github.com/Leechuihui/UoL-CS--Algorithms) | 2025-12-29 | JavaScript | [EN](https://github.com/Leechuihui/UoL-CS--Algorithms/blob/main/README.md) · [中文](https://github.com/Leechuihui/UoL-CS--Algorithms/blob/main/README.zh-CN.md) |
-| 16 | 🌌 [galaxy-audio-visualizer](https://github.com/Leechuihui/programing2-final-exam-report-galaxy-audio-visualizer) | 2025-10-12 | JavaScript | [EN](https://github.com/Leechuihui/programing2-final-exam-report-galaxy-audio-visualizer/blob/main/README.md) · [中文](https://github.com/Leechuihui/programing2-final-exam-report-galaxy-audio-visualizer/blob/main/README.zh-CN.md) |
-| 17 | 🎮 [game_project_6](https://github.com/Leechuihui/Programing-1--final-exam-report-game_project_6) | 2025-10-12 | JavaScript | [EN](https://github.com/Leechuihui/Programing-1--final-exam-report-game_project_6/blob/main/README.md) · [中文](https://github.com/Leechuihui/Programing-1--final-exam-report-game_project_6/blob/main/README.zh-CN.md) |
-| 18 | 📚 [-Online-Courses-Learning](https://github.com/Leechuihui/-Online-Courses-Learning) | 2025-01-10 | JavaScript | [EN](https://github.com/Leechuihui/-Online-Courses-Learning/blob/main/README.md) · [中文](https://github.com/Leechuihui/-Online-Courses-Learning/blob/main/README.zh-CN.md) |
+| 1 | [FreeHarbor](https://github.com/Leechuihui/FreeHarbor) | 2026-11-20 | HTML | [EN](https://github.com/Leechuihui/FreeHarbor/blob/main/README.md) · [中文](https://github.com/Leechuihui/FreeHarbor/blob/main/README.zh-CN.md) |
+| 2 | [umbra](https://github.com/Leechuihui/umbra) | 2026-11-19 | TypeScript | [EN](https://github.com/Leechuihui/umbra/blob/main/README.md) · [中文](https://github.com/Leechuihui/umbra/blob/main/README.zh-CN.md) |
+| 3 | [UoL-CS-Assignments](https://github.com/Leechuihui/UoL-CS-Assignments) | 2026-08-25 | JavaScript | [EN](https://github.com/Leechuihui/UoL-CS-Assignments/blob/main/README.md) · [中文](https://github.com/Leechuihui/UoL-CS-Assignments/blob/main/README.zh-CN.md) |
+| 4 | [Leechuihui](https://github.com/Leechuihui/Leechuihui)（本页） | 2026-08-24 | — | [EN](https://github.com/Leechuihui/Leechuihui/blob/main/README.md) · [中文](https://github.com/Leechuihui/Leechuihui/blob/main/README.zh-CN.md) |
+| 5 | [reverse-skill-pro](https://github.com/Leechuihui/reverse-skill-pro) | 2026-08-24 | PowerShell | [EN](https://github.com/Leechuihui/reverse-skill-pro/blob/main/README.md) · [中文](https://github.com/Leechuihui/reverse-skill-pro/blob/main/README.zh-CN.md) |
+| 6 | [HashWizard](https://github.com/Leechuihui/HashWizard) | 2026-08-17 | Python | [EN](https://github.com/Leechuihui/HashWizard/blob/main/README.md) · [中文](https://github.com/Leechuihui/HashWizard/blob/main/README.zh-CN.md) |
+| 7 | [LanShare-](https://github.com/Leechuihui/LanShare-) | 2026-07-25 | Python | [EN](https://github.com/Leechuihui/LanShare-/blob/main/README.md) · [中文](https://github.com/Leechuihui/LanShare-/blob/main/README.zh-CN.md) |
+| 8 | [cloud-mail-plus](https://github.com/Leechuihui/cloud-mail-plus) | 2026-05-28 | JavaScript | [EN](https://github.com/Leechuihui/cloud-mail-plus/blob/main/README.md) · [中文](https://github.com/Leechuihui/cloud-mail-plus/blob/main/README.zh-CN.md) |
+| 9 | [dnsdrdos](https://github.com/Leechuihui/dnsdrdos) | 2026-05-24 | C | [EN](https://github.com/Leechuihui/dnsdrdos/blob/main/README.md) · [中文](https://github.com/Leechuihui/dnsdrdos/blob/main/README.zh-CN.md) |
+| 10 | [nsediscover.py](https://github.com/Leechuihui/nsediscover.py) | 2026-05-24 | Python | [EN](https://github.com/Leechuihui/nsediscover.py/blob/main/README.md) · [中文](https://github.com/Leechuihui/nsediscover.py/blob/main/README.zh-CN.md) |
+| 11 | [NS-BIND9](https://github.com/Leechuihui/NS-BIND9) | 2026-05-24 | Config | [EN](https://github.com/Leechuihui/NS-BIND9/blob/main/README.md) · [中文](https://github.com/Leechuihui/NS-BIND9/blob/main/README.zh-CN.md) |
+| 12 | [LinkedInt.py](https://github.com/Leechuihui/LinkedInt.py) | 2026-05-19 | Python | [EN](https://github.com/Leechuihui/LinkedInt.py/blob/main/README.md) · [中文](https://github.com/Leechuihui/LinkedInt.py/blob/main/README.zh-CN.md) |
+| 13 | [osint_hunter_pro](https://github.com/Leechuihui/osint_hunter_pro) | 2026-05-16 | Python | [EN](https://github.com/Leechuihui/osint_hunter_pro/blob/main/README.md) · [中文](https://github.com/Leechuihui/osint_hunter_pro/blob/main/README.zh-CN.md) |
+| 14 | [ONSINT](https://github.com/Leechuihui/ONSINT) | 2026-05-10 | Python | [EN](https://github.com/Leechuihui/ONSINT/blob/main/README.md) · [中文](https://github.com/Leechuihui/ONSINT/blob/main/README.zh-CN.md) |
+| 15 | [UoL-CS--Algorithms](https://github.com/Leechuihui/UoL-CS--Algorithms) | 2025-12-29 | JavaScript | [EN](https://github.com/Leechuihui/UoL-CS--Algorithms/blob/main/README.md) · [中文](https://github.com/Leechuihui/UoL-CS--Algorithms/blob/main/README.zh-CN.md) |
+| 16 | [galaxy-audio-visualizer](https://github.com/Leechuihui/programing2-final-exam-report-galaxy-audio-visualizer) | 2025-10-12 | JavaScript | [EN](https://github.com/Leechuihui/programing2-final-exam-report-galaxy-audio-visualizer/blob/main/README.md) · [中文](https://github.com/Leechuihui/programing2-final-exam-report-galaxy-audio-visualizer/blob/main/README.zh-CN.md) |
+| 17 | [game_project_6](https://github.com/Leechuihui/Programing-1--final-exam-report-game_project_6) | 2025-10-12 | JavaScript | [EN](https://github.com/Leechuihui/Programing-1--final-exam-report-game_project_6/blob/main/README.md) · [中文](https://github.com/Leechuihui/Programing-1--final-exam-report-game_project_6/blob/main/README.zh-CN.md) |
+| 18 | [-Online-Courses-Learning](https://github.com/Leechuihui/-Online-Courses-Learning) | 2025-01-10 | JavaScript | [EN](https://github.com/Leechuihui/-Online-Courses-Learning/blob/main/README.md) · [中文](https://github.com/Leechuihui/-Online-Courses-Learning/blob/main/README.zh-CN.md) |
 
-## 🛠 技术栈
+<img src="assets/divider.svg" width="100%" alt="">
 
-`Python` · `Node.js` · `Go` · `Cloudflare Workers` · `Bash` · `Xray/V2Ray 生态`
+<p align="center"><sub>Ⅴ &nbsp;·&nbsp; 技 术 栈</sub></p>
 
-## 📫 联系方式
+## 技术栈
+
+`Python` · `Node.js` · `Go` · `Cloudflare Workers` · `Bash` · `Xray / V2Ray 生态`
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<p align="center"><sub>Ⅵ &nbsp;·&nbsp; 联 系</sub></p>
+
+## 联系
 
 - 博客：[blog.bgcbuilding.com](https://blog.bgcbuilding.com)
-- 在上述任一仓库提交 Issue / PR
+- 港湾：[leechuihui.github.io/FreeHarbor](https://leechuihui.github.io/FreeHarbor/)
+- 任何仓库下开 Issue 都可以找到我
 
----
+<div align="center">
+<img src="assets/quote.svg" width="92%" alt="安静地造，频繁地交付">
+</div>
 
-⭐️ **如果某个仓库为你节省了时间，一个 Star 也能帮助更多人发现它。**
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="欢迎再来">
+</picture>
+
+</div>

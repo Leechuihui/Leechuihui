@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 900" width="2400" height="900" role="img" aria-label="Leechuihui — Architect · CyberSecurity">
+<defs>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="11" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2B2921"/><stop offset="1" stop-color="#1B1914"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.82" cy="0.42" r="0.5">
+    <stop offset="0" stop-color="#94BE72" stop-opacity="0.2"/>
+    <stop offset="1" stop-color="#94BE72" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0.12" cy="0.9" r="0.5">
+    <stop offset="0" stop-color="#673065" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#673065" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="2400" height="900" fill="url(#bg)"/>
+<rect width="2400" height="900" fill="url(#glow)"/>
+<rect width="2400" height="900" fill="url(#glow2)"/>
+<rect width="2400" height="900" filter="url(#grain)"/>
+<circle cx="2240" cy="150" r="330" fill="none" stroke="#767B23" stroke-width="1.2" opacity="0.22" stroke-dasharray="1023.0 858.0" stroke-dashoffset="-150"/><circle cx="2240" cy="150" r="286" fill="none" stroke="#94BE72" stroke-width="1.2" opacity="0.3" stroke-dasharray="886.6 743.6" stroke-dashoffset="-187"/><circle cx="2240" cy="150" r="242" fill="none" stroke="#673065" stroke-width="1.2" opacity="0.55" stroke-dasharray="750.2 629.2" stroke-dashoffset="-224"/><circle cx="2240" cy="150" r="198" fill="none" stroke="#CCDBA7" stroke-width="1.2" opacity="0.55" stroke-dasharray="613.8 514.8" stroke-dashoffset="-261"/><circle cx="2240" cy="150" r="154" fill="none" stroke="#673065" stroke-width="1.2" opacity="0.45" stroke-dasharray="477.4 400.4" stroke-dashoffset="-298"/><circle cx="2240" cy="150" r="110" fill="none" stroke="#767B23" stroke-width="1.2" opacity="0.35" stroke-dasharray="341.0 286.0" stroke-dashoffset="-335"/><circle cx="2240" cy="150" r="4" fill="#CCDBA7"/>
+<g stroke="#4A4638" fill="none">
+  <rect x="56" y="56" width="2288" height="788" stroke-width="1.4" opacity="0.6"/>
+  <rect x="84" y="84" width="2232" height="732" stroke-width="0.8" opacity="0.3"/>
+</g>
+<text x="1200" y="250" font-family="'Avenir Next Condensed', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="500" letter-spacing="17" fill="#8A4A87" text-anchor="middle">ARCHITECT · CYBERSECURITY</text>
+<text x="1200" y="480" font-family="Canto Roman, 'Cormorant Garamond', 'Playfair Display', Didot, Georgia, 'Songti SC', 'STSong', serif" font-size="176" letter-spacing="8" fill="#F8F8F2" text-anchor="middle">LEECHUIHUI</text>
+<g opacity="0.8" stroke="#8A4A87" stroke-width="1"><line x1="1000" y1="548" x2="1176" y2="548"/><line x1="1224" y1="548" x2="1400" y2="548"/><circle cx="1000" cy="548" r="1.8" fill="#8A4A87" stroke="none"/><circle cx="1400" cy="548" r="1.8" fill="#8A4A87" stroke="none"/></g><path d="M 1200 540 L 1208 548 L 1200 556 L 1192 548 Z" fill="#8A4A87" opacity="0.8"/><path d="M 1200 544 L 1204 548 L 1200 552 L 1196 548 Z" fill="none" opacity="0"/>
+<text x="1200" y="646" font-family="Canto Roman, 'Cormorant Garamond', 'Playfair Display', Didot, Georgia, 'Songti SC', 'STSong', serif" font-size="44" letter-spacing="0" fill="#C9C4B4" text-anchor="middle" font-style="italic">Building tools that earn their star.</text>
+<text x="1200" y="722" font-family="Canto Roman, 'Cormorant Garamond', 'Playfair Display', Didot, Georgia, 'Songti SC', 'STSong', serif" font-size="34" letter-spacing="0" fill="#BCB7A7" text-anchor="middle">以实用赢得星标的作品集</text>
+<text x="1200" y="814" font-family="'Avenir Next Condensed', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="12" fill="#EFECAA" text-anchor="middle">FREEHARBOR · OSINT · REVERSE ENGINEERING</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 140" width="2400" height="140" role="img" aria-label="">
+<line x1="120" y1="70" x2="1130" y2="70" stroke="#E5E1D6" stroke-width="1"/>
+<line x1="1270" y1="70" x2="2280" y2="70" stroke="#E5E1D6" stroke-width="1"/>
+<circle cx="120" cy="70" r="2" fill="#673065" opacity="0.7"/>
+<circle cx="2280" cy="70" r="2" fill="#673065" opacity="0.7"/>
+<path d="M 1200 61 L 1209 70 L 1200 79 L 1191 70 Z" fill="#673065" opacity="0.9"/>
+<path d="M 1200 66 L 1204 70 L 1200 74 L 1196 70 Z" fill="#FFFFFF" opacity="0.9"/>
+</svg>
